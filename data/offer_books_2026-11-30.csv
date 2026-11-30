@@ -1,0 +1,91 @@
+PLAYER,PLAYER_TEAM,LINE,OVER_ODDS,UNDER_ODDS,OPP_TEAM,TOTAL_MATCH,BOOKMAKER,OVER_BOOK,UNDER_BOOK,N_BOOKS,N_BOOKS_SAME_LINE
+Luka Doncic,LAL,32.5,2.06,1.71,HOU,221.5,pinnacle,pinnacle,pinnacle,9,1
+Shai Gilgeous-Alexander,OKC,29.5,1.83,2.03,BKN,225.5,pinnacle,betrivers,pinnacle,8,3
+Jayson Tatum,BOS,27.5,1.88,1.97,DAL,218.5,pinnacle,fanduel,draftkings,10,8
+Nikola Jokic,DEN,25.5,1.85,2.0,DET,218.5,pinnacle,pinnacle,fanduel,8,6
+Darius Acuff Jr.,SAC,25.5,1.88,1.93,NOP,229.5,pinnacle,pinnacle,fanduel,8,6
+Jamal Murray,DEN,23.5,2.0,1.82,DET,218.5,pinnacle,fanduel,draftkings,8,5
+Zion Williamson,NOP,23.5,1.87,2.05,SAC,229.5,pinnacle,betmgm,williamhill_us,8,7
+Cooper Flagg,DAL,22.5,1.93,1.95,BOS,218.5,pinnacle,draftkings,betrivers,9,7
+Stephon Castle,SAS,22.5,1.9,2.03,MIL,227.5,pinnacle,fanduel,betonlineag,8,5
+Anthony Davis,WAS,22.5,1.89,1.96,CHA,213.5,pinnacle,draftkings,pinnacle,10,8
+Tyler Herro,MIL,20.5,1.89,1.95,SAS,227.5,pinnacle,pinnacle,williamhill_us,8,5
+Kyrie Irving,DAL,20.5,2.04,1.8,BOS,218.5,pinnacle,pinnacle,betrivers,9,3
+Brandon Miller,CHA,20.5,1.97,1.83,WAS,213.5,pinnacle,draftkings,pinnacle,9,6
+Austin Reaves,LAL,20.5,2.0,1.88,HOU,221.5,pinnacle,fanduel,draftkings,9,8
+Alperen Sengun,HOU,20.5,2.06,1.71,LAL,221.5,pinnacle,pinnacle,pinnacle,9,1
+Kevin Durant,HOU,20.5,1.89,1.95,LAL,221.5,pinnacle,betonlineag,betmgm,10,9
+Julius Randle,BKN,19.5,1.73,2.03,OKC,225.5,pinnacle,pinnacle,pinnacle,8,1
+Naz Reid,CHA,18.5,2.0,1.83,WAS,213.5,pinnacle,pinnacle,betrivers,9,7
+Ajay Mitchell,OKC,18.5,1.95,1.98,BKN,225.5,pinnacle,betmgm,pinnacle,9,8
+Coby White,CHA,18.5,1.91,1.96,WAS,213.5,pinnacle,draftkings,fanduel,9,8
+Jeremiah Fears,NOP,18.5,1.83,2.01,SAC,229.5,pinnacle,betrivers,pinnacle,9,5
+Michael Porter Jr,BKN,18.5,1.95,1.98,OKC,225.5,pinnacle,betmgm,draftkings,8,7
+Domantas Sabonis,SAC,16.5,2.02,1.8,NOP,229.5,pinnacle,betonlineag,betmgm,8,6
+Devin Vassell,SAS,16.5,1.93,1.96,MIL,227.5,pinnacle,draftkings,betrivers,8,7
+Saddiq Bey,NOP,16.5,1.96,1.94,SAC,229.5,fanduel,draftkings,williamhill_us,4,4
+AJ Dybantsa,WAS,16.5,1.96,1.93,CHA,213.5,pinnacle,draftkings,pinnacle,9,8
+Kyshawn George,WAS,16.5,2.02,1.81,CHA,213.5,pinnacle,pinnacle,betonlineag,9,2
+Daniss Jenkins,DET,16.5,1.95,1.89,DEN,218.5,pinnacle,betmgm,draftkings,8,6
+Trae Young,WAS,16.5,2.05,1.87,CHA,213.5,pinnacle,pinnacle,betmgm,9,5
+Isaiah Joe,DET,15.5,1.82,1.93,DEN,218.5,pinnacle,pinnacle,pinnacle,8,1
+Amen Thompson,HOU,15.5,1.92,1.93,LAL,221.5,pinnacle,betrivers,fanduel,9,8
+De'Aaron Fox,SAS,15.5,1.72,2.06,MIL,227.5,pinnacle,betrivers,pinnacle,8,2
+Julian Champagnie,SAS,15.5,2.4,1.53,MIL,227.5,pinnacle,pinnacle,pinnacle,8,1
+De'Andre Hunter,SAC,15.5,1.81,1.98,NOP,229.5,pinnacle,draftkings,fanduel,8,4
+Payton Pritchard,BOS,14.5,1.91,1.93,DAL,218.5,pinnacle,draftkings,fanduel,9,8
+Derrick White,BOS,14.5,1.92,1.94,DAL,218.5,pinnacle,pinnacle,fanduel,9,7
+Jared McCain,OKC,13.5,1.68,2.11,BKN,225.5,pinnacle,pinnacle,pinnacle,8,1
+Kyle Kuzma,MIL,13.5,2.0,1.91,SAS,227.5,pinnacle,fanduel,betmgm,8,7
+Jaime Jaquez Jr,MIL,13.5,2.02,1.83,SAS,227.5,pinnacle,betonlineag,betmgm,9,6
+Keegan Murray,SAC,13.5,1.91,1.89,NOP,229.5,pinnacle,fanduel,draftkings,8,7
+Jabari Smith Jr,HOU,13.5,1.8,2.01,LAL,221.5,pinnacle,fanduel,pinnacle,8,5
+Mikel Brown Jr.,BKN,13.5,1.98,1.82,OKC,225.5,pinnacle,draftkings,fanduel,8,5
+Grayson Allen,CHA,12.5,2.05,1.81,WAS,213.5,fanduel,circasports,draftkings,8,5
+John Collins,DET,12.5,2.0,1.88,DEN,218.5,pinnacle,fanduel,betrivers,8,6
+Aaron Gordon,DEN,12.5,2.02,1.87,DET,218.5,pinnacle,fanduel,betrivers,8,6
+Kevin Huerter,DET,12.5,2.04,1.72,DEN,218.5,pinnacle,pinnacle,pinnacle,8,1
+Ausar Thompson,DET,12.5,1.9,1.98,DEN,218.5,pinnacle,fanduel,draftkings,9,7
+Derik Queen,NOP,12.5,1.93,1.82,SAC,229.5,fanduel,fanduel,fanduel,1,1
+Fred VanVleet,HOU,12.5,1.83,2.05,LAL,221.5,pinnacle,fanduel,betmgm,9,7
+Brayden Burries,MIL,11.5,1.81,1.97,SAS,227.5,pinnacle,draftkings,draftkings,8,2
+P.J. Washington,DAL,11.5,1.87,2.09,BOS,218.5,pinnacle,betmgm,pinnacle,9,6
+Cameron Johnson,DEN,11.5,1.79,1.99,DET,218.5,pinnacle,draftkings,draftkings,8,2
+Ryan Rollins,MIL,11.5,1.77,2.09,SAS,227.5,pinnacle,betrivers,pinnacle,8,2
+Kel'el Ware,MIL,11.5,1.73,2.03,SAS,227.5,pinnacle,pinnacle,pinnacle,8,1
+Paul Reed Jr,DET,11.5,1.88,1.96,DEN,218.5,fanduel,draftkings,fanduel,7,6
+Christian Braun,DEN,11.5,1.85,1.92,DET,218.5,pinnacle,pinnacle,betrivers,8,2
+Walker Kessler,LAL,11.5,1.97,1.89,HOU,221.5,pinnacle,betonlineag,betrivers,9,7
+Naji Marshall,DAL,10.5,1.87,1.95,BOS,218.5,pinnacle,draftkings,betmgm,9,7
+Neemias Queta,BOS,10.5,1.78,1.96,DAL,218.5,pinnacle,pinnacle,pinnacle,8,1
+Egor Demin,BKN,10.5,1.97,1.85,OKC,225.5,pinnacle,pinnacle,betonlineag,8,7
+Sam Hauser,BOS,9.5,2.09,1.77,DAL,218.5,fanduel,betonlineag,fanduel,7,4
+Luke Kornet,SAS,9.5,2.09,1.69,MIL,227.5,pinnacle,pinnacle,pinnacle,8,1
+Malik Monk,SAC,9.5,1.94,1.91,NOP,229.5,fanduel,fanduel,draftkings,5,4
+Isaiah Hartenstein,OKC,9.5,1.8,2.06,BKN,225.5,pinnacle,fanduel,pinnacle,8,5
+Tari Eason,HOU,9.5,2.25,1.6,LAL,221.5,pinnacle,pinnacle,pinnacle,8,1
+Zaccharie Risacher,DAL,9.5,1.98,1.88,BOS,218.5,pinnacle,fanduel,draftkings,8,6
+Javonte Green,DET,9.5,2.08,1.8,DEN,218.5,pinnacle,fanduel,betrivers,8,4
+Day'Ron Sharpe,BKN,9.5,2.0,1.92,OKC,225.5,pinnacle,fanduel,betrivers,8,7
+Moussa Diabate,CHA,9.5,1.87,1.96,WAS,213.5,pinnacle,fanduel,draftkings,7,6
+Noah Clowney,BKN,8.5,2.0,1.91,OKC,225.5,fanduel,fanduel,betmgm,7,6
+Daniel Gafford,DAL,8.5,2.13,1.76,BOS,218.5,pinnacle,pinnacle,fanduel,8,7
+Alex Sarr,WAS,8.5,1.96,2.0,CHA,213.5,pinnacle,fanduel,betmgm,8,7
+Quentin Grimes,LAL,8.5,1.88,2.0,HOU,221.5,fanduel,fanduel,betmgm,7,5
+Kenrich Williams,OKC,8.5,1.68,2.1,BKN,225.5,pinnacle,pinnacle,pinnacle,8,1
+Nate Ament,MIL,7.5,2.05,1.93,SAS,227.5,fanduel,betonlineag,draftkings,6,5
+Alex Caruso,OKC,7.5,1.87,2.0,BKN,225.5,pinnacle,fanduel,betmgm,7,6
+Emanuel Sharp,SAC,7.5,1.91,1.98,NOP,229.5,fanduel,fanduel,draftkings,6,6
+Danny Wolf,BKN,7.5,1.88,1.96,OKC,225.5,pinnacle,draftkings,fanduel,8,7
+Reed Sheppard,HOU,7.5,2.0,1.86,LAL,221.5,fanduel,fanduel,draftkings,5,5
+Christian Anderson,CHA,6.5,1.97,1.83,WAS,213.5,fanduel,draftkings,betmgm,7,6
+Bennett Stirtz,OKC,6.5,1.83,2.0,BKN,225.5,pinnacle,williamhill_us,pinnacle,8,6
+Morez Johnson Jr.,DAL,6.5,1.93,1.88,BOS,218.5,fanduel,draftkings,fanduel,7,6
+Bilal Coulibaly,WAS,6.5,2.05,1.93,CHA,213.5,pinnacle,betmgm,betrivers,8,7
+Grant Williams,CHA,5.5,2.0,1.88,WAS,213.5,draftkings,betmgm,draftkings,4,4
+Sion James,CHA,5.5,2.05,1.93,WAS,213.5,pinnacle,betmgm,betrivers,8,7
+Marcus Smart,HOU,5.5,1.82,2.05,LAL,221.5,pinnacle,fanduel,betmgm,8,7
+Matisse Thybulle,LAL,5.5,1.94,1.91,HOU,221.5,pinnacle,draftkings,betmgm,8,7
+Baylor Scheierman,BOS,5.5,1.9,2.05,DAL,218.5,draftkings,draftkings,betmgm,5,4
+Jake LaRavia,LAL,5.5,1.89,2.0,HOU,221.5,fanduel,draftkings,betrivers,7,6
+Ziaire Williams,LAL,5.5,1.88,1.91,HOU,221.5,fanduel,fanduel,betmgm,5,5
