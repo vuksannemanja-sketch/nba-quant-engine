@@ -1,0 +1,30 @@
+PLAYER,PLAYER_TEAM,LINE,OVER_ODDS,UNDER_ODDS,OPP_TEAM,TOTAL_MATCH,BOOKMAKER,OVER_BOOK,UNDER_BOOK,N_BOOKS,N_BOOKS_SAME_LINE
+Tyrese Maxey,PHI,25.5,2.11,1.68,ATL,,pinnacle,pinnacle,pinnacle,9,1
+Joel Embiid,PHI,23.5,1.84,2.02,ATL,,pinnacle,draftkings,fanduel,9,8
+Jalen Johnson,ATL,22.5,1.88,1.98,PHI,,pinnacle,pinnacle,fanduel,9,4
+Nickeil Alexander-Walker,ATL,20.5,2.0,1.83,PHI,,pinnacle,circasports,draftkings,9,6
+LeBron James,PHI,18.5,2.0,1.85,ATL,,pinnacle,circasports,betrivers,9,6
+Onyeka Okongwu,ATL,14.5,2.01,1.83,PHI,,pinnacle,draftkings,fanduel,10,9
+VJ Edgecombe,PHI,13.5,1.96,2.0,ATL,,pinnacle,fanduel,circasports,9,8
+Aaron Wiggins,ATL,10.5,1.88,2.0,PHI,,pinnacle,fanduel,betmgm,8,7
+Dyson Daniels,ATL,10.5,1.93,1.95,PHI,,pinnacle,pinnacle,betmgm,8,7
+Luguentz Dort,ATL,9.5,1.86,1.94,PHI,,pinnacle,betonlineag,draftkings,8,7
+Dominick Barlow,PHI,9.5,2.11,1.68,ATL,,pinnacle,pinnacle,pinnacle,8,1
+Anfernee Simons,PHI,8.5,1.94,1.88,ATL,,pinnacle,fanduel,draftkings,8,7
+Kingston Flemings,ATL,7.5,2.01,1.85,PHI,,pinnacle,pinnacle,fanduel,8,5
+Kentavious Caldwell-Pope,PHI,4.5,1.82,2.0,ATL,,fanduel,fanduel,betmgm,7,6
+Victor Wembanyama,SAS,30.5,1.98,1.83,DAL,,pinnacle,pinnacle,draftkings,9,2
+Cooper Flagg,DAL,24.5,2.2,1.75,SAS,,pinnacle,circasports,pinnacle,9,4
+Kyrie Irving,DAL,22.5,2.0,1.8,SAS,,pinnacle,pinnacle,betmgm,9,3
+Dylan Harper,SAS,17.5,1.91,1.95,DAL,,pinnacle,betmgm,pinnacle,9,8
+Stephon Castle,SAS,16.5,1.83,2.09,DAL,,pinnacle,betmgm,pinnacle,9,3
+De'Aaron Fox,SAS,12.5,1.95,1.87,DAL,,pinnacle,betmgm,fanduel,9,7
+P.J. Washington,DAL,12.5,1.68,2.2,SAS,,pinnacle,pinnacle,circasports,9,2
+Devin Vassell,SAS,11.5,1.96,1.84,DAL,,pinnacle,fanduel,draftkings,9,7
+Naji Marshall,DAL,10.5,2.0,1.83,SAS,,pinnacle,betmgm,draftkings,9,8
+Julian Champagnie,SAS,9.5,2.01,1.83,DAL,,pinnacle,draftkings,betmgm,8,6
+Zaccharie Risacher,DAL,8.5,2.19,1.77,SAS,,pinnacle,pinnacle,betrivers,8,2
+Daniel Gafford,DAL,7.5,2.08,1.87,SAS,,pinnacle,fanduel,betmgm,8,7
+Keldon Johnson,SAS,7.5,2.04,1.8,DAL,,pinnacle,fanduel,betmgm,8,6
+Morez Johnson Jr.,DAL,5.5,1.98,1.83,SAS,,fanduel,fanduel,betmgm,7,6
+Max Christie,DAL,5.5,1.75,2.05,SAS,,draftkings,draftkings,draftkings,3,1
