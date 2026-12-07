@@ -1,0 +1,44 @@
+PLAYER,PLAYER_TEAM,LINE,OVER_ODDS,UNDER_ODDS,OPP_TEAM,TOTAL_MATCH,BOOKMAKER,OVER_BOOK,UNDER_BOOK,N_BOOKS,N_BOOKS_SAME_LINE
+Luka Doncic,LAL,32.5,1.92,1.83,OKC,,pinnacle,pinnacle,pinnacle,8,1
+Shai Gilgeous-Alexander,OKC,30.5,1.88,1.93,LAL,,pinnacle,fanduel,betrivers,8,7
+Austin Reaves,LAL,21.5,2.03,1.8,OKC,,pinnacle,pinnacle,betrivers,8,3
+Ayo Dosunmu,MIN,21.5,2.0,1.88,LAC,,pinnacle,pinnacle,betrivers,9,5
+Brandon Ingram,LAC,18.5,1.88,2.07,MIN,,pinnacle,fanduel,betonlineag,9,7
+Darius Garland,LAC,18.5,2.0,1.93,MIN,,pinnacle,circasports,draftkings,9,7
+Jonathan Kuminga,MIN,17.5,1.98,1.89,LAC,,pinnacle,fanduel,betrivers,9,6
+Terrence Shannon Jr.,MIN,17.5,1.91,1.99,LAC,,pinnacle,betmgm,pinnacle,8,7
+Bones Hyland,MIN,17.5,1.98,1.77,LAC,,pinnacle,pinnacle,pinnacle,7,1
+Ajay Mitchell,OKC,17.5,2.0,1.83,LAL,,pinnacle,fanduel,circasports,8,5
+Jared McCain,OKC,13.5,1.91,1.97,LAL,,pinnacle,circasports,pinnacle,8,7
+Rui Hachimura,LAC,13.5,1.96,1.88,MIN,,pinnacle,pinnacle,draftkings,9,8
+Walker Kessler,LAL,12.5,2.35,1.67,OKC,,pinnacle,circasports,betrivers,8,3
+Brook Lopez,LAC,11.5,1.96,1.91,MIN,,pinnacle,fanduel,betmgm,8,7
+Rudy Gobert,MIN,10.5,1.95,1.92,LAC,,pinnacle,draftkings,betrivers,8,7
+Aday Mara,OKC,9.5,2.08,1.84,LAL,,pinnacle,pinnacle,draftkings,7,3
+Quentin Grimes,LAL,9.5,2.0,1.83,OKC,,pinnacle,fanduel,williamhill_us,8,6
+Alex Caruso,OKC,8.5,1.9,2.11,LAL,,fanduel,draftkings,williamhill_us,6,4
+Max Strus,LAC,8.5,2.27,1.77,MIN,,pinnacle,pinnacle,betrivers,8,3
+Derrick Jones,LAC,8.5,1.97,1.91,MIN,,pinnacle,draftkings,betmgm,8,7
+Bennett Stirtz,OKC,8.5,2.65,1.5,LAL,,pinnacle,bovada,pinnacle,7,2
+Keaton Wagler,LAC,8.5,1.85,1.95,MIN,,pinnacle,fanduel,pinnacle,8,6
+Trey Lyles,MIN,8.5,1.93,1.93,LAC,,pinnacle,pinnacle,fanduel,7,5
+Sandro Mamukelashvili,LAL,7.5,2.09,1.79,OKC,,pinnacle,pinnacle,betrivers,7,5
+Isaiah Hartenstein,OKC,7.5,1.94,1.88,LAL,,pinnacle,betrivers,fanduel,8,7
+Kenrich Williams,OKC,6.5,1.89,2.01,LAL,,pinnacle,williamhill_us,draftkings,7,5
+Jake LaRavia,LAL,6.5,2.04,1.85,OKC,,pinnacle,pinnacle,betrivers,7,6
+Matisse Thybulle,LAL,5.5,1.75,2.14,OKC,,pinnacle,draftkings,pinnacle,7,3
+Joan Beringer,MIN,5.5,1.86,2.0,LAC,,fanduel,betonlineag,betrivers,6,5
+Kris Dunn,LAC,5.5,2.18,1.71,MIN,,pinnacle,pinnacle,betmgm,8,2
+Maxime Raynaud,SAC,6.5,1.93,1.83,DEN,,betonlineag,betonlineag,betonlineag,1,1
+Darius Acuff Jr.,SAC,25.5,2.17,1.65,DEN,,pinnacle,pinnacle,pinnacle,9,1
+Jamal Murray,DEN,24.5,1.96,1.88,SAC,,pinnacle,fanduel,pinnacle,9,7
+Nikola Jokic,DEN,23.5,1.83,1.97,SAC,,pinnacle,betmgm,pinnacle,9,7
+De'Andre Hunter,SAC,15.5,2.04,1.87,DEN,,pinnacle,fanduel,betmgm,8,5
+Cameron Johnson,DEN,13.5,2.02,1.88,SAC,,pinnacle,fanduel,draftkings,8,7
+Domantas Sabonis,SAC,13.5,1.81,2.1,DEN,,pinnacle,draftkings,circasports,9,5
+Keegan Murray,SAC,12.5,1.95,1.93,DEN,,pinnacle,pinnacle,fanduel,9,8
+Aaron Gordon,DEN,11.5,1.68,2.11,SAC,,pinnacle,pinnacle,pinnacle,9,1
+Christian Braun,DEN,11.5,1.85,1.98,SAC,,pinnacle,fanduel,draftkings,8,5
+DeMar DeRozan,DEN,8.5,1.87,1.97,SAC,,pinnacle,betmgm,draftkings,9,7
+Julian Strawther,DEN,8.5,2.0,1.78,SAC,,fanduel,fanduel,fanduel,7,2
+Emanuel Sharp,SAC,7.5,1.85,1.91,DEN,,betonlineag,betonlineag,betonlineag,1,1

@@ -1,0 +1,54 @@
+PLAYER,PLAYER_TEAM,LINE,OVER_ODDS,UNDER_ODDS,OPP_TEAM,TOTAL_MATCH,BOOKMAKER,OVER_BOOK,UNDER_BOOK,N_BOOKS,N_BOOKS_SAME_LINE
+Giannis Antetokounmpo,MIA,28.5,1.96,1.79,IND,235.5,pinnacle,pinnacle,pinnacle,8,1
+Scottie Barnes,TOR,24.5,1.95,1.94,CHA,207.5,pinnacle,betmgm,fanduel,8,6
+Pascal Siakam,IND,23.5,1.98,1.8,MIA,235.5,pinnacle,pinnacle,betmgm,9,2
+Julius Randle,BKN,22.5,1.88,2.03,CHI,228.5,pinnacle,fanduel,pinnacle,8,6
+Michael Porter Jr,BKN,21.5,2.03,1.88,CHI,228.5,pinnacle,betonlineag,williamhill_us,8,5
+Stephen Curry,GSW,21.5,1.88,1.98,NOP,234.5,pinnacle,pinnacle,fanduel,9,3
+Brandon Miller,CHA,20.5,2.11,1.68,TOR,207.5,pinnacle,pinnacle,pinnacle,9,1
+Bam Adebayo,MIA,20.5,2.0,1.82,IND,235.5,pinnacle,pinnacle,fanduel,8,2
+Zion Williamson,NOP,20.5,1.85,1.96,GSW,234.5,pinnacle,draftkings,pinnacle,10,7
+Matas Buzelis,CHI,19.5,1.93,1.87,BKN,228.5,pinnacle,fanduel,pinnacle,9,3
+Coby White,CHA,18.5,1.95,1.92,TOR,207.5,pinnacle,draftkings,betrivers,8,6
+Yaxel Lendeborg,GSW,18.5,1.77,2.01,NOP,234.5,pinnacle,circasports,pinnacle,9,3
+Immanuel Quickley,TOR,17.5,2.06,1.91,CHA,207.5,pinnacle,fanduel,betrivers,8,6
+R.J. Barrett,TOR,16.5,1.98,1.8,CHA,207.5,pinnacle,pinnacle,betmgm,8,2
+Trey Murphy III,NOP,16.5,1.74,2.03,GSW,234.5,pinnacle,pinnacle,pinnacle,9,1
+Jeremiah Fears,NOP,16.5,2.02,1.93,GSW,234.5,pinnacle,williamhill_us,betrivers,9,8
+Naz Reid,CHA,16.5,2.15,1.83,TOR,207.5,pinnacle,pinnacle,betmgm,8,3
+Mikel Brown Jr.,BKN,16.5,2.03,1.73,CHI,228.5,pinnacle,pinnacle,pinnacle,8,1
+Brandin Podziemski,GSW,15.5,1.98,1.93,NOP,234.5,pinnacle,pinnacle,draftkings,9,7
+Klay Thompson,MIA,15.5,1.96,1.87,IND,235.5,pinnacle,fanduel,betmgm,8,7
+Jalen Smith,CHI,15.5,2.03,1.88,BKN,228.5,pinnacle,pinnacle,betrivers,8,4
+Buddy Hield,CHI,14.5,2.02,1.83,BKN,228.5,pinnacle,pinnacle,draftkings,8,5
+Andrew Nembhard,IND,14.5,1.92,2.0,MIA,235.5,pinnacle,betrivers,fanduel,10,8
+Davion Mitchell,MIA,14.5,2.0,1.88,IND,235.5,pinnacle,fanduel,betrivers,8,7
+Tyrese Haliburton,IND,13.5,2.0,1.95,MIA,235.5,pinnacle,draftkings,betrivers,9,4
+Saddiq Bey,NOP,13.5,2.06,1.85,GSW,234.5,pinnacle,fanduel,betrivers,8,4
+Aaron Nesmith,IND,13.5,2.07,1.77,MIA,235.5,pinnacle,pinnacle,fanduel,9,5
+Josh Giddey,CHI,12.5,1.97,1.96,BKN,228.5,pinnacle,betonlineag,fanduel,8,7
+Grayson Allen,CHA,12.5,1.98,1.85,TOR,207.5,pinnacle,fanduel,williamhill_us,8,7
+Tre Jones,CHI,12.5,1.98,1.91,BKN,228.5,pinnacle,williamhill_us,betmgm,8,7
+Kelly Oubre Jr.,IND,12.5,2.02,1.83,MIA,235.5,pinnacle,pinnacle,betmgm,8,5
+Ivica Zubac,IND,12.5,2.06,1.8,MIA,235.5,pinnacle,pinnacle,fanduel,9,7
+Ja'Kobe Walter,TOR,11.5,2.04,1.76,CHA,207.5,pinnacle,pinnacle,fanduel,8,2
+Day'Ron Sharpe,BKN,11.5,1.92,1.9,CHI,228.5,pinnacle,draftkings,pinnacle,8,7
+Charles Bassey,GSW,10.5,1.92,1.88,NOP,234.5,pinnacle,draftkings,fanduel,8,7
+De'Anthony Melton,GSW,9.5,1.98,1.88,NOP,234.5,pinnacle,pinnacle,betrivers,8,6
+Derik Queen,NOP,9.5,1.95,1.92,GSW,234.5,pinnacle,pinnacle,betrivers,7,6
+Isaac Okoro,CHI,9.5,2.3,1.57,BKN,228.5,pinnacle,pinnacle,pinnacle,8,1
+Egor Demin,BKN,9.5,1.95,1.94,CHI,228.5,pinnacle,betrivers,williamhill_us,8,6
+Danny Wolf,BKN,9.5,2.04,1.76,CHI,228.5,pinnacle,fanduel,fanduel,8,2
+Jakob Poeltl,TOR,9.5,1.97,1.91,CHA,207.5,pinnacle,betrivers,betmgm,8,7
+Collin Murray-Boyles,TOR,9.5,2.15,1.66,CHA,207.5,pinnacle,pinnacle,pinnacle,8,1
+Obi Toppin,IND,9.5,1.9,1.91,MIA,235.5,pinnacle,fanduel,draftkings,8,7
+Pelle Larsson,MIA,9.5,1.94,1.98,IND,235.5,pinnacle,betrivers,fanduel,8,7
+Noah Clowney,BKN,8.5,2.0,1.92,CHI,228.5,pinnacle,betonlineag,betrivers,8,7
+Moussa Diabate,CHA,8.5,2.0,1.93,TOR,207.5,pinnacle,betrivers,pinnacle,8,7
+Gui Santos,GSW,8.5,1.88,1.88,NOP,234.5,betonlineag,betonlineag,betonlineag,1,1
+Grant Williams,CHA,6.5,1.97,1.8,TOR,207.5,betonlineag,betonlineag,betonlineag,1,1
+Herb Jones,NOP,6.5,2.08,1.77,GSW,234.5,fanduel,fanduel,draftkings,6,4
+Patrick Williams,CHI,5.5,1.94,1.95,BKN,228.5,fanduel,fanduel,betmgm,7,6
+Yves Missi,NOP,5.5,2.05,1.91,GSW,234.5,pinnacle,williamhill_us,betmgm,8,7
+Draymond Green,GSW,4.5,1.91,2.05,NOP,234.5,pinnacle,pinnacle,circasports,9,7
+Ryan Kalkbrenner,CHA,3.5,1.74,2.15,TOR,207.5,draftkings,draftkings,betmgm,5,4
